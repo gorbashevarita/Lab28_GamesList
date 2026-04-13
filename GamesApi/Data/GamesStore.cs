@@ -16,6 +16,7 @@ public static class GamesStore {
         new Game {
             Id = 3, Title = "Grand Theft Auto: San Andreas", Genre = "Action-adventure", ReleaseYear = 2004
         },
+
     };
     public static int NextId() => _nextId++;
 }
